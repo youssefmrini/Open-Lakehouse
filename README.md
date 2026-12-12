@@ -25,3 +25,5 @@ The notebooks will expand into the target folder.
 > **Note:** items prefixed with `Deprecated_` are retained for historical reference and may
 > use older APIs. Prefer the current [Delta Lake documentation](https://docs.delta.io/latest/index.html)
 > and the two PDFs above for up-to-date guidance.
+
+> **Looking for runnable Delta Lake notebooks?** Check the actively maintained collection in [`youssefmrini/Databricks-Assets/Delta-Lake`](https://github.com/youssefmrini/Databricks-Assets/tree/main/Delta-Lake) (Liquid Clustering, Deletion Vectors, UniForm, Variant, Type Widening, and Iceberg comparisons).
