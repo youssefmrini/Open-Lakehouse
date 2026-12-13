@@ -4,8 +4,9 @@ Reference materials and best practices for building an **Open Lakehouse** with *
 
 ## Contents
 
-| File | Description |
+| File / Folder | Description |
 |------|-------------|
+| [`iceberg-v3-demo/`](./iceberg-v3-demo/) | Complete Apache Iceberg V3 features demo notebook (`iceberg_v3_demo.py`) and walkthrough guide on Databricks. |
 | `Delta Lake Tips, Tricks, and Best Practices.pdf` | Practical guidance on optimizing Delta tables — file sizing, `OPTIMIZE`, clustering, `VACUUM`, and common pitfalls. |
 | `What's New in Delta 4.0.pdf` | Overview of the features introduced in Delta Lake 4.0. |
 | `Deprecated_Rapid-Start_ Delta Lake.dbc` | A Databricks archive (`.dbc`) with an older "rapid start" Delta Lake demo notebook. Kept for reference. |
